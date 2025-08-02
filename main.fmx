@@ -1,0 +1,244 @@
+object HeaderFooterForm: THeaderFooterForm
+  Left = 0
+  Top = 0
+  Caption = 'CashGrab'
+  ClientHeight = 945
+  ClientWidth = 468
+  Fill.Kind = Solid
+  Position = MainFormCenter
+  FormFactor.Width = 1440
+  FormFactor.Height = 900
+  FormFactor.Devices = [Desktop]
+  OnCreate = FormCreate
+  DesignerMasterStyle = 0
+  object Header: TToolBar
+    Size.Width = 468.000000000000000000
+    Size.Height = 36.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 0
+    object TMSFNCToolBarButton6: TTMSFNCToolBarButton
+      Align = Left
+      Margins.Left = 10.000000000000000000
+      Margins.Top = 3.000000000000000000
+      Margins.Right = 20.000000000000000000
+      Margins.Bottom = 3.000000000000000000
+      Position.X = 10.000000000000000000
+      Position.Y = 3.000000000000000000
+      Size.Width = 30.000000000000000000
+      Size.Height = 30.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 1
+      TextVisible = False
+      Bitmaps = <
+        item
+          BitmapName = 'Account_35px.png'
+        end>
+      LargeLayoutBitmaps = <>
+      Layout = bblBitmap
+      DisabledBitmaps = <>
+      HoverBitmaps = <>
+      LargeLayoutDisabledBitmaps = <>
+      LargeLayoutHoverBitmaps = <>
+      BitmapVisible = True
+      BitmapContainer = global.BitMaps
+      Appearance.Transparent = True
+      ControlIndex = 0
+    end
+    object TMSFNCToolBarButton1: TTMSFNCToolBarButton
+      Align = Right
+      Margins.Left = 10.000000000000000000
+      Margins.Top = 3.000000000000000000
+      Margins.Right = 20.000000000000000000
+      Margins.Bottom = 3.000000000000000000
+      Position.X = 418.000000000000000000
+      Position.Y = 3.000000000000000000
+      Size.Width = 30.000000000000000000
+      Size.Height = 30.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 0
+      TextVisible = False
+      Bitmaps = <
+        item
+          BitmapName = 'Gear_35px.png'
+        end>
+      LargeLayoutBitmaps = <>
+      Layout = bblBitmap
+      DisabledBitmaps = <>
+      HoverBitmaps = <>
+      LargeLayoutDisabledBitmaps = <>
+      LargeLayoutHoverBitmaps = <>
+      BitmapVisible = True
+      BitmapContainer = global.BitMaps
+      Appearance.Transparent = True
+      ControlIndex = 0
+    end
+  end
+  object TMSFNCToolBar1: TTMSFNCToolBar
+    Align = Bottom
+    Position.Y = 883.000000000000000000
+    Size.Width = 468.000000000000000000
+    Size.Height = 62.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 3
+    CompactBitmaps = <>
+    object btn_info: TTMSFNCToolBarButton
+      Margins.Left = 10.000000000000000000
+      Margins.Right = 10.000000000000000000
+      Position.X = 19.000000000000000000
+      Position.Y = 3.000000000000000000
+      Size.Width = 56.000000000000000000
+      Size.Height = 56.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 1
+      OnClick = btn_infoClick
+      TextVisible = False
+      Bitmaps = <
+        item
+          BitmapName = 'Info_50px.png'
+        end>
+      LargeLayoutBitmaps = <>
+      Layout = bblBitmap
+      DisabledBitmaps = <>
+      HoverBitmaps = <>
+      LargeLayoutDisabledBitmaps = <>
+      LargeLayoutHoverBitmaps = <>
+      BitmapVisible = True
+      BitmapContainer = global.BitMaps
+      AutoBitmapSize = True
+      Appearance.Transparent = True
+      ControlIndex = 0
+    end
+    object TMSFNCToolBarButton2: TTMSFNCToolBarButton
+      Margins.Left = 10.000000000000000000
+      Margins.Right = 10.000000000000000000
+      Position.X = 98.000000000000000000
+      Position.Y = 3.000000000000000000
+      Size.Width = 56.000000000000000000
+      Size.Height = 56.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 5
+      TextVisible = False
+      Bitmaps = <
+        item
+          BitmapName = 'Today_50px.png'
+        end>
+      LargeLayoutBitmaps = <>
+      Layout = bblBitmap
+      DisabledBitmaps = <>
+      HoverBitmaps = <>
+      LargeLayoutDisabledBitmaps = <>
+      LargeLayoutHoverBitmaps = <>
+      BitmapVisible = True
+      BitmapContainer = global.BitMaps
+      AutoBitmapSize = True
+      Appearance.Transparent = True
+      ControlIndex = 1
+    end
+    object btn_schema: TTMSFNCToolBarButton
+      Margins.Left = 10.000000000000000000
+      Margins.Right = 10.000000000000000000
+      Position.X = 177.000000000000000000
+      Position.Y = 3.000000000000000000
+      Size.Width = 56.000000000000000000
+      Size.Height = 56.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 4
+      OnClick = btn_schemaClick
+      TextVisible = False
+      Bitmaps = <
+        item
+          BitmapName = 'Calendar_50px.png'
+        end>
+      LargeLayoutBitmaps = <>
+      Layout = bblBitmap
+      DisabledBitmaps = <>
+      HoverBitmaps = <>
+      LargeLayoutDisabledBitmaps = <>
+      LargeLayoutHoverBitmaps = <>
+      BitmapVisible = True
+      BitmapContainer = global.BitMaps
+      AutoBitmapSize = True
+      Appearance.Transparent = True
+      ControlIndex = 2
+    end
+    object TMSFNCToolBarButton4: TTMSFNCToolBarButton
+      Margins.Left = 10.000000000000000000
+      Margins.Right = 10.000000000000000000
+      Position.X = 256.000000000000000000
+      Position.Y = 3.000000000000000000
+      Size.Width = 56.000000000000000000
+      Size.Height = 56.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 3
+      TextVisible = False
+      Bitmaps = <
+        item
+          BitmapName = 'Chat_50px.png'
+        end>
+      LargeLayoutBitmaps = <>
+      Layout = bblBitmap
+      DisabledBitmaps = <>
+      HoverBitmaps = <>
+      LargeLayoutDisabledBitmaps = <>
+      LargeLayoutHoverBitmaps = <>
+      BitmapVisible = True
+      BitmapContainer = global.BitMaps
+      AutoBitmapSize = True
+      Appearance.Transparent = True
+      ControlIndex = 3
+    end
+    object TMSFNCToolBarButton5: TTMSFNCToolBarButton
+      Margins.Left = 10.000000000000000000
+      Margins.Right = 10.000000000000000000
+      Position.X = 335.000000000000000000
+      Position.Y = 3.000000000000000000
+      Size.Width = 56.000000000000000000
+      Size.Height = 56.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 2
+      TextVisible = False
+      Bitmaps = <
+        item
+          BitmapName = 'Settings_50px.png'
+        end>
+      LargeLayoutBitmaps = <>
+      Layout = bblBitmap
+      DisabledBitmaps = <>
+      HoverBitmaps = <>
+      LargeLayoutDisabledBitmaps = <>
+      LargeLayoutHoverBitmaps = <>
+      BitmapVisible = True
+      BitmapContainer = global.BitMaps
+      AutoBitmapSize = True
+      Appearance.Transparent = True
+      ControlIndex = 4
+    end
+  end
+  object TMSFNCButton6: TTMSFNCButton
+    Size.Width = 100.000000000000000000
+    Size.Height = 40.000000000000000000
+    Size.PlatformDefault = False
+    Position.X = 46.000000000000000000
+    Position.Y = 835.000000000000000000
+    TabOrder = 4
+    Text = 'SCHEMA HANT.'
+  end
+  object TMSFNCButton8: TTMSFNCButton
+    Size.Width = 100.000000000000000000
+    Size.Height = 40.000000000000000000
+    Size.PlatformDefault = False
+    Position.X = 177.000000000000000000
+    Position.Y = 835.000000000000000000
+    TabOrder = 2
+    Text = 'PERSONAL HANT.'
+  end
+  object TMSFNCButton7: TTMSFNCButton
+    Size.Width = 100.000000000000000000
+    Size.Height = 40.000000000000000000
+    Size.PlatformDefault = False
+    Position.X = 320.000000000000000000
+    Position.Y = 835.000000000000000000
+    TabOrder = 1
+    Text = 'RUMS BOKNING'
+  end
+end

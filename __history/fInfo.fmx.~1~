@@ -1,0 +1,5 @@
+object frInfo: TfrInfo
+  Size.Width = 400.000000000000000000
+  Size.Height = 699.000000000000000000
+  Size.PlatformDefault = False
+end

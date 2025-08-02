@@ -1,0 +1,53 @@
+object frInfo: TfrInfo
+  Size.Width = 400.000000000000000000
+  Size.Height = 699.000000000000000000
+  Size.PlatformDefault = False
+  object TMSFNCPanel1: TTMSFNCPanel
+    Align = Top
+    Size.Width = 400.000000000000000000
+    Size.Height = 41.000000000000000000
+    Size.PlatformDefault = False
+    TabOrder = 1
+    Sections = <>
+    Header.Text = 'SCHEMA'
+    Header.Font.Size = 14.000000000000000000
+    Header.Font.Color = xFF454545
+    Header.Font.StyleExt = {00070000000000000004000000}
+    Header.Visible = False
+    Header.Fill.Color = xFFEEF2F9
+    Footer.Text = 'Footer'
+    Footer.Font.Size = 14.000000000000000000
+    Footer.Font.Color = xFF454545
+    Footer.Fill.Color = xFFEEF2F9
+    object CornerButton2: TCornerButton
+      Align = Right
+      Margins.Left = 10.000000000000000000
+      Margins.Top = 5.000000000000000000
+      Margins.Right = 10.000000000000000000
+      Margins.Bottom = 5.000000000000000000
+      Position.X = 314.000000000000000000
+      Position.Y = 5.000000000000000000
+      Sides = [Top, Left, Bottom, Right]
+      Size.Width = 76.000000000000000000
+      Size.Height = 31.000000000000000000
+      Size.PlatformDefault = False
+      TabOrder = 1
+      Text = 'ST'#196'NG'
+      TextSettings.Trimming = None
+      XRadius = 3.000000000000000000
+      YRadius = 3.000000000000000000
+      OnClick = CornerButton2Click
+    end
+    object Label1: TLabel
+      StyledSettings = [Family, Style, FontColor]
+      Position.X = 144.000000000000000000
+      Position.Y = 8.000000000000000000
+      Size.Width = 49.000000000000000000
+      Size.Height = 17.000000000000000000
+      Size.PlatformDefault = False
+      TextSettings.Font.Size = 16.000000000000000000
+      Text = 'INFO'
+      TabOrder = 2
+    end
+  end
+end
